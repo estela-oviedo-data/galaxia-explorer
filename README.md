@@ -4,7 +4,7 @@
 
 Viaje interactivo por el sistema solar: campo de estrellas 3D con salto a la velocidad de la luz, ficha de cada planeta y calculadora de peso según la gravedad.
 
-**🔗 Demo en vivo:** https://rumenco1221.github.io/galaxia-explorer/
+**🔗 Demo en vivo:** https://estela-oviedo-data.github.io/galaxia-explorer/
 
 ![Captura de Galaxia Explorer en escritorio](images/captura-escritorio.png)
 
@@ -54,7 +54,7 @@ galaxia-explorer/
 
 ## ▶️ Cómo verlo
 
-1. Descargá o cloná el repositorio: `git clone https://github.com/Rumenco1221/galaxia-explorer.git`
+1. Descargá o cloná el repositorio: `git clone https://github.com/estela-oviedo-data/galaxia-explorer.git`
 2. Abrí `index.html` con doble clic, o usá la extensión **Live Server** de VS Code.
 
 ## ✅ Pruebas
@@ -76,7 +76,7 @@ Verifica SEO básico, semántica, accesibilidad de imágenes y que existan los a
 ## 👩‍💻 Autora
 
 **Estela Oviedo Cortez** — Desarrolladora Full Stack en formación.
-[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/Rumenco1221)
+[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/estela-oviedo-data)
 
 ## 📄 Licencia
 
